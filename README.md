@@ -279,12 +279,6 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 ---
 
-## 📬 Contact
-
-- **GitHub:** [github.com/x64-team/kortex](https://github.com/x64-team/kortex)
-- **Email:** team@x64-kortex.com
-
----
 
 <p align="center">
   <b>「 HUMAN IMAGINATION BUILT WITH AI 」</b><br/>
